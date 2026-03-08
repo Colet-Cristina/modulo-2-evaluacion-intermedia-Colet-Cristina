@@ -5,13 +5,12 @@
 }
 
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: "Roboto", sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background-color: #f0f0f0;
-
+  background-color: #8f8f91;
 }
 
 .main {
@@ -19,8 +18,8 @@ body {
   padding: 30px;
   border: 2px solid #560685;
   border-radius: 8px;
-  background-color: #fae9f5;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #c2c1c1;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
   text-align: center;
 }
 
@@ -28,7 +27,7 @@ body {
   font-size: 28px;
   font-weight: 700;
   margin-bottom: 20px;
-  color: #333;
+  color: #2d3436;
 }
 
 .instruction {
